@@ -1,20 +1,41 @@
 @layer components {
   .sc-card {
-    @apply rounded-[2rem] bg-white shadow-sm border border-coal/10;
+    @apply rounded-[2rem] bg-white/85 shadow-sm border border-coal/10;
   }
+
+  .sc-card-premium {
+    @apply sc-card relative overflow-hidden transition hover:shadow-md hover:-translate-y-0.5;
+  }
+
+  .sc-card-premium:before {
+    content: "";
+    @apply absolute inset-0 opacity-0 transition;
+    background: linear-gradient(135deg, rgba(31,56,85,0.10), rgba(227,217,199,0.18));
+  }
+
+  .sc-card-premium:hover:before { opacity: 1; }
+
   .sc-pill {
     @apply inline-flex items-center rounded-full border border-sapphire/15 bg-white/60 px-3 py-1 text-xs text-sapphire;
   }
+
   .sc-btn {
     @apply inline-flex items-center justify-center rounded-full px-6 py-3 text-sm transition;
   }
+
   .sc-btn-primary {
     @apply sc-btn bg-sapphire text-white shadow-sm hover:opacity-90;
   }
+
   .sc-btn-ghost {
     @apply sc-btn border border-white/25 text-white hover:bg-white/10;
   }
+
   .sc-btn-outline {
     @apply sc-btn border border-sapphire/20 bg-white/70 text-sapphire hover:bg-white;
+  }
+
+  .sc-miniicon {
+    @apply inline-flex h-9 w-9 items-center justify-center rounded-full bg-sapphire/10 text-sapphire text-sm;
   }
 }
