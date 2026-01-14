@@ -3,3 +3,20 @@
 @tailwind utilities;
 
 @import "./components.css";
+
+/* Buttons: unified look */
+@layer components{
+  .sc-btn{
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-medium transition
+           focus:outline-none focus:ring-2 focus:ring-sapphire/30 focus:ring-offset-2 focus:ring-offset-sand;
+  }
+  .sc-btn-primary{
+    @apply sc-btn bg-sapphire text-white shadow-sm hover:opacity-90;
+  }
+  .sc-btn-outline{
+    @apply sc-btn border border-sapphire/20 bg-white/70 text-sapphire hover:bg-white;
+  }
+  .sc-btn-ghost{
+    @apply sc-btn border border-white/25 bg-white/0 text-white hover:bg-white/10;
+  }
+}

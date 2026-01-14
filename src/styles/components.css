@@ -39,3 +39,36 @@
     @apply inline-flex h-9 w-9 items-center justify-center rounded-full bg-sapphire/10 text-sapphire text-sm;
   }
 }
+
+@layer components {
+  .sc-card {
+    @apply rounded-[2rem] border border-coal/10 bg-white/70 shadow-sm backdrop-blur;
+  }
+
+  .sc-card-premium {
+    @apply rounded-[2rem] border border-coal/10 bg-white/65 shadow-sm backdrop-blur
+           transition hover:-translate-y-0.5 hover:shadow-md hover:border-sapphire/25;
+  }
+
+  .sc-miniicon {
+    @apply inline-flex h-9 w-9 items-center justify-center rounded-full
+           bg-white/75 border border-sapphire/15 text-sapphire text-sm shadow-sm;
+  }
+}
+
+@layer components {
+  .sc-card-premium {
+    position: relative;
+    overflow: hidden;
+  }
+  .sc-card-premium::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(600px circle at 20% 10%, rgba(255,255,255,.55), transparent 45%);
+    opacity: .0;
+    transition: opacity .25s ease;
+    pointer-events: none;
+  }
+  .sc-card-premium:hover::before { opacity: .9; }
+}

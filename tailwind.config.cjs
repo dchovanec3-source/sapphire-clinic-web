@@ -1,14 +1,13 @@
-/** @type {import('tailwindcss').Config} */
+/** @type {import("tailwindcss").Config} */
 module.exports = {
   content: ["./src/**/*.{astro,html,js,jsx,ts,tsx,md,mdx}"],
   theme: {
     extend: {
       colors: {
-        sapphire: "var(--sapphire-blue)",
-        oyster: "var(--oyster-white)",
-        sand: "var(--sand)",
-        coal: "var(--coal)",
-        white: "var(--white)",
+        sapphire: "#0B1E3A",
+        coal: "#0F172A",
+        sand: "#F6F3ED",
+        oyster: "#E9E4DB",
       },
     },
   },

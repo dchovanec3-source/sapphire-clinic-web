@@ -14,25 +14,36 @@ const {
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
-  </head>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght;400;500;600&family=Playfair+Display:wght;500;600&display=swap" rel="stylesheet">
+</head>
 
   <body class="min-h-screen bg-sand text-coal antialiased">
     <header class="sticky top-0 z-50 border-b border-coal/10 bg-sand/75 backdrop-blur">
       <div class="mx-auto max-w-6xl px-5 py-4">
         <div class="flex items-center justify-between gap-4">
           <a href="/" class="flex items-center gap-3">
-            <img src="/brand/logo.png" alt="Sapphire Clinic" class="h-10 w-auto" />
-          </a>
+  <div class="rounded-2xl bg-white/70 p-2 shadow-sm border border-coal/10">
+    <img src="/brand/logo.png" alt="Sapphire Clinic" class="h-9 w-auto" />
+  </div>
+  <div class="hidden sm:block leading-tight">
+    <div class="text-sapphire font-semibold">Sapphire Clinic</div>
+    <div class="text-xs text-coal/70">Beauty salon</div>
+    <div class="text-xs text-coal/55">Dermato venerológia · Estetika · Plastika</div>
+  </div>
+</a>
 
           <nav class="hidden items-center gap-1 text-sm md:flex">
             <a class="rounded-full px-3 py-2 hover:bg-white/70 hover:text-sapphire" href="/">Domov</a>
             <a class="rounded-full px-3 py-2 hover:bg-white/70 hover:text-sapphire" href="/sluzby">Služby</a>
-            <a class="rounded-full px-3 py-2 hover:bg-white/70 hover:text-sapphire" href="/o-nas">O nás</a>
+                        <a class="rounded-full px-3 py-2 hover:bg-white/70 hover:text-sapphire" href="/ambulancia">Ambulancia</a>
+<a class="rounded-full px-3 py-2 hover:bg-white/70 hover:text-sapphire" href="/o-nas">O nás</a>
             <a class="rounded-full px-3 py-2 hover:bg-white/70 hover:text-sapphire" href="/blog">Blog</a>
             <a class="rounded-full px-3 py-2 hover:bg-white/70 hover:text-sapphire" href="/kontakt">Kontakt</a>
           </nav>
 
-          <a href="/kontakt" class="rounded-full bg-sapphire px-4 py-2 text-sm text-white shadow-sm hover:opacity-90">
+          <a href="/kontakt" class="sc-btn-primary">
             Objednať sa
           </a>
         </div>

@@ -9,50 +9,65 @@ import BaseLayout from "../layouts/BaseLayout.astro";
       <div class="absolute top-[220px] left-10 h-[360px] w-[360px] rounded-full bg-sapphire/10 blur-3xl"></div>
     </div>
 
-    <!-- TOP cards -->
+    <!-- TOP strip -->
     <section class="mx-auto max-w-6xl px-5 pt-10">
       <div class="grid gap-6 md:grid-cols-12 md:items-stretch">
+        <!-- brand block (bez bieleho pozadia) -->
         <div class="md:col-span-3">
-          <div class="sc-card h-full p-6 flex items-center justify-center bg-white/85">
-            <img src="/brand/logo.png" alt="Sapphire Clinic" class="h-14 w-auto opacity-95" />
+          <div class="sc-card h-full p-6 bg-white/30 border border-white/35 shadow-sm backdrop-blur">
+            <div class="flex h-full flex-col items-center justify-center text-center">
+              <div class="rounded-3xl bg-white/35 border border-white/40 p-4 shadow-sm backdrop-blur">
+                <img src="/brand/logo.png" alt="Sapphire Clinic" class="h-14 w-auto opacity-95" />
+              </div>
+              <p class="mt-4 text-xs text-coal/60">Dermato venerológia · Estetika · Plastika</p>
+            </div>
           </div>
         </div>
 
         <div class="md:col-span-9">
-          <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            <a href="/sluzby#derma" class="sc-card-premium p-5">
+          <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+            <a href="/ambulancia" class="sc-card-premium p-5 bg-white/35">
+              <div class="flex items-center gap-3">
+                <span class="sc-miniicon">✦</span>
+                <p class="text-xs text-coal/60">Ambulancia</p>
+              </div>
+              <p class="mt-3 font-semibold text-sapphire sc-serif">Technológie</p>
+              <p class="mt-2 text-sm text-coal/75">Prístroje a postupy</p>
+            </a>
+
+            <a href="/sluzby#derma" class="sc-card-premium p-5 bg-white/35">
               <div class="flex items-center gap-3">
                 <span class="sc-miniicon">✦</span>
                 <p class="text-xs text-coal/60">Dermatovenerológia</p>
               </div>
-              <p class="mt-3 font-semibold text-sapphire">Koža a prevencia</p>
+              <p class="mt-3 font-semibold text-sapphire sc-serif">Koža a prevencia</p>
               <p class="mt-2 text-sm text-coal/75">Diagnostika a liečba</p>
             </a>
 
-            <a href="/sluzby#estetika" class="sc-card-premium p-5">
+            <a href="/sluzby#estetika" class="sc-card-premium p-5 bg-white/35">
               <div class="flex items-center gap-3">
                 <span class="sc-miniicon">✦</span>
                 <p class="text-xs text-coal/60">Estetická medicína</p>
               </div>
-              <p class="mt-3 font-semibold text-sapphire">Prirodzenosť</p>
+              <p class="mt-3 font-semibold text-sapphire sc-serif">Prirodzenosť</p>
               <p class="mt-2 text-sm text-coal/75">Svieži výsledok</p>
             </a>
 
-            <a href="/sluzby#plastika" class="sc-card-premium p-5">
+            <a href="/sluzby#plastika" class="sc-card-premium p-5 bg-white/35">
               <div class="flex items-center gap-3">
                 <span class="sc-miniicon">✦</span>
                 <p class="text-xs text-coal/60">Plastická chirurgia</p>
               </div>
-              <p class="mt-3 font-semibold text-sapphire">Precíznosť</p>
+              <p class="mt-3 font-semibold text-sapphire sc-serif">Precíznosť</p>
               <p class="mt-2 text-sm text-coal/75">Bezpečný postup</p>
             </a>
 
-            <a href="/sluzby#beauty" class="sc-card-premium p-5">
+            <a href="/sluzby#beauty" class="sc-card-premium p-5 bg-white/35">
               <div class="flex items-center gap-3">
                 <span class="sc-miniicon">✦</span>
                 <p class="text-xs text-coal/60">Beauty svet</p>
               </div>
-              <p class="mt-3 font-semibold text-sapphire">Starostlivosť</p>
+              <p class="mt-3 font-semibold text-sapphire sc-serif">Starostlivosť</p>
               <p class="mt-2 text-sm text-coal/75">Komfort a pleť</p>
             </a>
           </div>
@@ -70,15 +85,26 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 
         <div class="relative grid gap-10 p-8 md:grid-cols-2 md:p-12">
           <div class="text-white">
-            <p class="sc-pill border-white/25 bg-white/10 text-white">Súkromná ambulancia · Žilina</p>
+            <p class="inline-flex items-center rounded-full border border-white/25 bg-white/15 px-4 py-2 text-xs text-white backdrop-blur">
+              Súkromná ambulancia · Žilina
+            </p>
             <h1 class="mt-4 text-4xl leading-tight md:text-5xl">Sapphire Clinic</h1>
             <p class="mt-4 text-white/85 text-lg">
-              Dermatológia, estetická medicína, plastická chirurgia a beauty ošetrenia – bezpečne, prirodzene a s jasným plánom.
+              Dermatovenerológia, estetická medicína, plastická chirurgia a beauty ošetrenia – bezpečne, prirodzene a s jasným plánom.
+            </p>
+
+            <p class="mt-4 text-white/75 text-sm max-w-xl">
+              Beauty ambulancia pomáha zlepšiť vzhľad, podporiť sebavedomie a prirodzene zdokonaliť črty –
+              vždy s ohľadom na zdravie, komfort a realistické očakávania.
             </p>
 
             <div class="mt-7 flex flex-col gap-3 sm:flex-row">
-              <a href="/kontakt" class="sc-btn-primary bg-white text-sapphire hover:opacity-95">Objednať sa</a>
-              <a href="/sluzby" class="sc-btn-ghost">Pozrieť služby</a>
+              <a href="/kontakt" class="sc-btn-primary bg-white text-sapphire hover:opacity-95">
+                Objednať sa
+              </a>
+              <a href="/sluzby" class="sc-btn-ghost">
+                Pozrieť služby
+              </a>
             </div>
 
             <div class="mt-8 grid gap-3 sm:grid-cols-3 text-sm">
@@ -96,8 +122,8 @@ import BaseLayout from "../layouts/BaseLayout.astro";
                 <li><span class="font-semibold">2.</span> Návrh postupu a odporúčania</li>
                 <li><span class="font-semibold">3.</span> Starostlivosť a kontrola</li>
               </ol>
-              <a href="/kontakt" class="mt-8 inline-flex rounded-full bg-white px-5 py-2 text-sm text-sapphire hover:opacity-95">
-                Kontakt a mapa
+              <a href="/ambulancia" class="sc-btn-outline mt-8">
+                Ambulancia a technológie
               </a>
             </div>
           </div>

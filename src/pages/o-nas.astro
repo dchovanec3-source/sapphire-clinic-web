@@ -2,58 +2,56 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 ---
 <BaseLayout title="O nás | Sapphire Clinic">
-  <section class="mx-auto max-w-6xl px-5 py-16">
-    <h1 class="text-4xl text-sapphire">O nás</h1>
-    <p class="mt-3 max-w-3xl text-coal/80">
-      Sapphire Clinic je súkromná ambulancia, kde spájame medicínsku odbornosť, cit pre estetiku a ľudský prístup.
-      Záleží nám na bezpečnosti, prirodzených výsledkoch a jasnej komunikácii – aby ste vždy vedeli, čo a prečo robíme.
-    </p>
+  <section class="mx-auto max-w-6xl px-5 py-14 md:py-16">
+    <div class="max-w-3xl">
+      <p class="sc-pill">O nás</p>
+      <h1 class="mt-4 text-4xl text-sapphire md:text-5xl sc-serif">Náš tím</h1>
+      <p class="mt-4 text-lg text-coal/80">
+        Súkromná starostlivosť s dôrazom na bezpečný postup, prirodzený výsledok a jasnú komunikáciu.
+      </p>
+    </div>
 
     <div class="mt-10 grid gap-6 md:grid-cols-2">
-      <div class="rounded-2xl bg-white p-7 shadow-sm">
+      <div class="sc-card p-8">
         <p class="text-sm text-coal/60">Primárka</p>
-        <h2 class="mt-1 text-2xl text-sapphire">Dra. Gabriela Špániková</h2>
+        <h2 class="mt-2 text-2xl text-sapphire sc-serif">MUDr. Gabriela Špániková</h2>
         <p class="mt-3 text-coal/80">
-          Vedie odbornú starostlivosť kliniky a zameriava sa na dermatologickú diagnostiku, liečbu a dlhodobé nastavenie
-          starostlivosti o pleť. Pri estetických riešeniach kladie dôraz na prirodzený výsledok, bezpečný postup a
-          individuálny plán.
+          Plastická a estetická chirurgia. Zameriava sa na prirodzené výsledky a individuálne plánovanie postupu.
+          Pôsobí aj v medzinárodnom prostredí (plastická a estetická chirurgia v Barcelone).
         </p>
-        <ul class="mt-4 list-disc pl-5 text-coal/80">
-          <li>individuálny plán starostlivosti</li>
-          <li>zrozumiteľné vysvetlenie možností</li>
-          <li>dôraz na bezpečnosť a prirodzenosť</li>
-        </ul>
+        <div class="mt-6 grid gap-3 text-sm text-coal/75">
+          <div class="rounded-2xl bg-sand p-4">Estetické konzultácie a plán zákrokov</div>
+          <div class="rounded-2xl bg-sand p-4">Tvarovanie kontúr a symetria</div>
+          <div class="rounded-2xl bg-sand p-4">Dôraz na bezpečnosť a následnú starostlivosť</div>
+        </div>
       </div>
 
-      <div class="rounded-2xl bg-white p-7 shadow-sm">
+      <div class="sc-card p-8">
         <p class="text-sm text-coal/60">Lekár</p>
-        <h2 class="mt-1 text-2xl text-sapphire">MUDr. Peter Špánik</h2>
+        <h2 class="mt-2 text-2xl text-sapphire sc-serif">MUDr. Peter Špánik</h2>
         <p class="mt-3 text-coal/80">
-          Venuje sa konzultáciám a výkonom, pri ktorých je dôležitá precíznosť, citlivý prístup a realistické očakávania.
-          Prioritou je bezpečná indikácia výkonu, jasné vysvetlenie postupu a komfort pacienta.
+          Dermatovenerológia a estetická medicína. Venuje sa vyšetreniam kože, hodnoteniu kožných zmien,
+          prevencii a odporúčaniu ďalšieho postupu. Pôsobí aj v dermatovenerologickej ambulantnej praxi v Žiline.
         </p>
-        <ul class="mt-4 list-disc pl-5 text-coal/80">
-          <li>precízny a citlivý prístup</li>
-          <li>bezpečný postup a jasné odporúčania</li>
-          <li>diskrétnosť a komfort</li>
-        </ul>
+        <div class="mt-6 grid gap-3 text-sm text-coal/75">
+          <div class="rounded-2xl bg-sand p-4">Dermatoskopické vyšetrenia a kontroly</div>
+          <div class="rounded-2xl bg-sand p-4">Návrh starostlivosti o pleť</div>
+          <div class="rounded-2xl bg-sand p-4">Estetické ošetrenia s dôrazom na prirodzenosť</div>
+        </div>
       </div>
     </div>
 
-    <div class="mt-10 rounded-2xl bg-white p-7 shadow-sm">
-      <h2 class="text-2xl text-sapphire">Ako pracujeme</h2>
-      <div class="mt-4 grid gap-6 md:grid-cols-3">
+    <div class="mt-10 rounded-[2rem] bg-sapphire px-8 py-10 text-white shadow-sm md:px-10">
+      <div class="grid gap-6 md:grid-cols-2 md:items-center">
         <div>
-          <p class="font-semibold text-sapphire">1) Konzultácia</p>
-          <p class="mt-2 text-coal/80">Najprv zistíme potreby, zdravotný kontext a očakávania.</p>
+          <h3 class="text-3xl sc-serif">Objednanie na konzultáciu</h3>
+          <p class="mt-3 text-white/85">
+            Napíš alebo zavolaj – dohodneme termín a odporučíme ďalší postup podľa toho, čo je pre vás najvhodnejšie.
+          </p>
         </div>
-        <div>
-          <p class="font-semibold text-sapphire">2) Návrh riešenia</p>
-          <p class="mt-2 text-coal/80">Vysvetlíme možnosti a odporučíme vhodný postup.</p>
-        </div>
-        <div>
-          <p class="font-semibold text-sapphire">3) Starostlivosť</p>
-          <p class="mt-2 text-coal/80">Záleží nám na výsledku aj na následnej starostlivosti.</p>
+        <div class="flex flex-col gap-3 sm:flex-row md:justify-end">
+          <a href="/kontakt" class="sc-btn-primary bg-white text-sapphire hover:opacity-95">Kontakt a mapa</a>
+          <a href="/ambulancia" class="sc-btn-ghost">Ambulancia</a>
         </div>
       </div>
     </div>

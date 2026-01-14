@@ -18,3 +18,11 @@ body{
 
 a { color: inherit; text-decoration: none; }
 a:hover { text-decoration: none; }
+
+/* --- Sapphire Clinic (lux) typography --- */
+:root{
+  --sc-body: "Inter", ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  --sc-serif: "Playfair Display", ui-serif, Georgia, "Times New Roman", Times, serif;
+}
+html{ font-family: var(--sc-body); }
+h1,h2,h3,.sc-serif{ font-family: var(--sc-serif); letter-spacing: -0.02em; }

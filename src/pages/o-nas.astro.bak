@@ -1,0 +1,61 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+<BaseLayout title="O nás | Sapphire Clinic">
+  <section class="mx-auto max-w-6xl px-5 py-16">
+    <h1 class="text-4xl text-sapphire">O nás</h1>
+    <p class="mt-3 max-w-3xl text-coal/80">
+      Sapphire Clinic je súkromná ambulancia, kde spájame medicínsku odbornosť, cit pre estetiku a ľudský prístup.
+      Záleží nám na bezpečnosti, prirodzených výsledkoch a jasnej komunikácii – aby ste vždy vedeli, čo a prečo robíme.
+    </p>
+
+    <div class="mt-10 grid gap-6 md:grid-cols-2">
+      <div class="rounded-2xl bg-white p-7 shadow-sm">
+        <p class="text-sm text-coal/60">Primárka</p>
+        <h2 class="mt-1 text-2xl text-sapphire">Dra. Gabriela Špániková</h2>
+        <p class="mt-3 text-coal/80">
+          Vedie odbornú starostlivosť kliniky a zameriava sa na dermatologickú diagnostiku, liečbu a dlhodobé nastavenie
+          starostlivosti o pleť. Pri estetických riešeniach kladie dôraz na prirodzený výsledok, bezpečný postup a
+          individuálny plán.
+        </p>
+        <ul class="mt-4 list-disc pl-5 text-coal/80">
+          <li>individuálny plán starostlivosti</li>
+          <li>zrozumiteľné vysvetlenie možností</li>
+          <li>dôraz na bezpečnosť a prirodzenosť</li>
+        </ul>
+      </div>
+
+      <div class="rounded-2xl bg-white p-7 shadow-sm">
+        <p class="text-sm text-coal/60">Lekár</p>
+        <h2 class="mt-1 text-2xl text-sapphire">MUDr. Peter Špánik</h2>
+        <p class="mt-3 text-coal/80">
+          Venuje sa konzultáciám a výkonom, pri ktorých je dôležitá precíznosť, citlivý prístup a realistické očakávania.
+          Prioritou je bezpečná indikácia výkonu, jasné vysvetlenie postupu a komfort pacienta.
+        </p>
+        <ul class="mt-4 list-disc pl-5 text-coal/80">
+          <li>precízny a citlivý prístup</li>
+          <li>bezpečný postup a jasné odporúčania</li>
+          <li>diskrétnosť a komfort</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="mt-10 rounded-2xl bg-white p-7 shadow-sm">
+      <h2 class="text-2xl text-sapphire">Ako pracujeme</h2>
+      <div class="mt-4 grid gap-6 md:grid-cols-3">
+        <div>
+          <p class="font-semibold text-sapphire">1) Konzultácia</p>
+          <p class="mt-2 text-coal/80">Najprv zistíme potreby, zdravotný kontext a očakávania.</p>
+        </div>
+        <div>
+          <p class="font-semibold text-sapphire">2) Návrh riešenia</p>
+          <p class="mt-2 text-coal/80">Vysvetlíme možnosti a odporučíme vhodný postup.</p>
+        </div>
+        <div>
+          <p class="font-semibold text-sapphire">3) Starostlivosť</p>
+          <p class="mt-2 text-coal/80">Záleží nám na výsledku aj na následnej starostlivosti.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

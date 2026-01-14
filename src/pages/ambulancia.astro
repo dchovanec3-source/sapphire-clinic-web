@@ -1,0 +1,77 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+<BaseLayout title="Ambulancia | Sapphire Clinic">
+  <section class="mx-auto max-w-6xl px-5 py-14 md:py-16">
+    <div class="max-w-3xl">
+      <p class="sc-pill">Ambulancia</p>
+      <h1 class="mt-4 text-4xl text-sapphire md:text-5xl">Technológie a prístroje</h1>
+      <p class="mt-4 text-lg text-coal/80">
+        Pracujeme s dôrazom na hygienu, bezpečnosť, presné vyšetrenie a prirodzený výsledok.
+        Nižšie je prehľad základného vybavenia a postupov, ktoré sa bežne využívajú pri estetických ošetreniach a vyšetreniach kože.
+      </p>
+    </div>
+
+    <div class="mt-10 grid gap-6 md:grid-cols-3">
+      <div class="sc-card p-8">
+        <p class="text-sm text-coal/60">Výplne (kyselina hyalurónová)</p>
+        <h2 class="mt-2 text-2xl text-sapphire">Pery a lícne kosti</h2>
+        <p class="mt-3 text-coal/80">
+          Pri aplikácii sa používajú sterilné jednorazové sety (ihly alebo tupé kanyly podľa indikácie),
+          dezinfekcia, prípadne lokálne znecitlivenie a kontrola symetrie.
+          Dôležitá je presná technika, plánovanie objemu a priebežné hodnotenie výsledku.
+        </p>
+        <div class="mt-6 grid gap-3 text-sm text-coal/75">
+          <div class="rounded-2xl bg-sand p-4">Sterilné jednorazové sety</div>
+          <div class="rounded-2xl bg-sand p-4">Dezinfekcia a hygienický protokol</div>
+          <div class="rounded-2xl bg-sand p-4">Kontrola symetrie (foto/označenie)</div>
+        </div>
+      </div>
+
+      <div class="sc-card p-8">
+        <p class="text-sm text-coal/60">Vyšetrenie kože</p>
+        <h2 class="mt-2 text-2xl text-sapphire">Dermatoskopia</h2>
+        <p class="mt-3 text-coal/80">
+          Na vyšetrenie pigmentových znamienok a kožných zmien sa využíva dermatoskop – optický prístroj,
+          ktorý umožňuje detailnejšie posúdenie štruktúr na koži. Pri potrebe sledovania sa robí fotodokumentácia
+          a plán kontrol.
+        </p>
+        <div class="mt-6 grid gap-3 text-sm text-coal/75">
+          <div class="rounded-2xl bg-sand p-4">Dermatoskopické vyšetrenie</div>
+          <div class="rounded-2xl bg-sand p-4">Fotodokumentácia / sledovanie</div>
+          <div class="rounded-2xl bg-sand p-4">Odporúčanie ďalších krokov</div>
+        </div>
+      </div>
+
+      <div class="sc-card p-8">
+        <p class="text-sm text-coal/60">Odstraňovanie kožných útvarov</p>
+        <h2 class="mt-2 text-2xl text-sapphire">Znamienka a drobné lézie</h2>
+        <p class="mt-3 text-coal/80">
+          Spôsob odstránenia sa volí podľa typu útvaru a jeho umiestnenia. V praxi sa využívajú ambulantné postupy
+          s dôrazom na lokálne znecitlivenie, sterilitu a následnú starostlivosť. Pri podozrivých zmenách sa rieši aj
+          odborné posúdenie a ďalší postup.
+        </p>
+        <div class="mt-6 grid gap-3 text-sm text-coal/75">
+          <div class="rounded-2xl bg-sand p-4">Lokálne znecitlivenie</div>
+          <div class="rounded-2xl bg-sand p-4">Sterilný zákrok + krytie</div>
+          <div class="rounded-2xl bg-sand p-4">Pokyny k hojeniu</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-10 rounded-[2rem] bg-sapphire px-8 py-10 text-white shadow-sm md:px-10">
+      <div class="grid gap-6 md:grid-cols-2 md:items-center">
+        <div>
+          <h3 class="text-3xl">Chcem konzultáciu</h3>
+          <p class="mt-3 text-white/85">
+            Počas konzultácie vysvetlíme možnosti a odporučíme bezpečný postup podľa potrieb a zdravotného kontextu.
+          </p>
+        </div>
+        <div class="flex flex-col gap-3 sm:flex-row md:justify-end">
+          <a href="/kontakt" class="sc-btn-primary bg-white text-sapphire hover:opacity-95">Kontakt a objednanie</a>
+          <a href="/sluzby" class="sc-btn-ghost">Služby</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
