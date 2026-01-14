@@ -1,5 +1,8 @@
 ---
-const { title = "Sapphire Clinic", description = "Súkromná ambulancia – dermato venerológia, estetická medicína a plastická chirurgia." } = Astro.props;
+const {
+  title = "Sapphire Clinic",
+  description = "Súkromná ambulancia – dermato venerológia, estetická medicína a plastická chirurgia."
+} = Astro.props;
 ---
 <!doctype html>
 <html lang="sk">
@@ -10,23 +13,25 @@ const { title = "Sapphire Clinic", description = "Súkromná ambulancia – derm
     <meta name="description" content={description} />
     <link rel="stylesheet" href="/styles/global.css" />
   </head>
-  <body>
-    <header class="sticky top-0 z-50 border-b border-coal/10 bg-sand/80 backdrop-blur">
-      <div class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4">
-        <a href="/" class="flex items-center gap-3">
-          <img src="/brand/logo.png" alt="Sapphire Clinic" class="h-9 w-auto" />
-        </a>
+  <body class="min-h-screen">
+    <header class="sticky top-0 z-50 border-b border-coal/10 bg-sand/75 backdrop-blur">
+      <div class="mx-auto max-w-6xl px-5 py-4">
+        <div class="flex items-center justify-between">
+          <a href="/" class="flex items-center gap-3">
+            <img src="/brand/logo.png" alt="Sapphire Clinic" class="h-9 w-auto" />
+          </a>
 
-        <nav class="hidden gap-6 text-sm md:flex">
-          <a class="hover:text-sapphire" href="/sluzby">Služby</a>
-          <a class="hover:text-sapphire" href="/o-nas">O nás</a>
-          <a class="hover:text-sapphire" href="/blog">Blog</a>
-          <a class="hover:text-sapphire" href="/kontakt">Kontakt</a>
-        </nav>
+          <nav class="hidden items-center gap-2 text-sm md:flex">
+            <a class="rounded-full px-3 py-2 hover:bg-white/70 hover:text-sapphire" href="/sluzby">Služby</a>
+            <a class="rounded-full px-3 py-2 hover:bg-white/70 hover:text-sapphire" href="/o-nas">O nás</a>
+            <a class="rounded-full px-3 py-2 hover:bg-white/70 hover:text-sapphire" href="/blog">Blog</a>
+            <a class="rounded-full px-3 py-2 hover:bg-white/70 hover:text-sapphire" href="/kontakt">Kontakt</a>
+          </nav>
 
-        <a href="/kontakt" class="rounded-full bg-sapphire px-4 py-2 text-sm text-white hover:opacity-90">
-          Objednať sa
-        </a>
+          <a href="/kontakt" class="rounded-full bg-sapphire px-4 py-2 text-sm text-white shadow-sm hover:opacity-90">
+            Objednať sa
+          </a>
+        </div>
       </div>
     </header>
 
@@ -34,11 +39,36 @@ const { title = "Sapphire Clinic", description = "Súkromná ambulancia – derm
       <slot />
     </main>
 
-    <footer class="mt-16 border-t border-coal/10">
-      <div class="mx-auto max-w-6xl px-5 py-10 text-sm text-coal/80">
-        <div class="flex flex-col gap-2 md:flex-row md:items-center md:justify-between">
+    <footer class="mt-16 border-t border-coal/10 bg-white/40">
+      <div class="mx-auto max-w-6xl px-5 py-12">
+        <div class="grid gap-8 md:grid-cols-3">
+          <div>
+            <p class="text-sapphire font-semibold">Sapphire Clinic</p>
+            <p class="mt-2 text-sm text-coal/70">
+              Dermato venerológia · Estetická medicína · Plastická chirurgia · Beauty
+            </p>
+          </div>
+
+          <div class="text-sm text-coal/70">
+            <p class="font-semibold text-coal">Navigácia</p>
+            <div class="mt-2 grid gap-2">
+              <a class="hover:text-sapphire" href="/sluzby">Služby</a>
+              <a class="hover:text-sapphire" href="/o-nas">O nás</a>
+              <a class="hover:text-sapphire" href="/blog">Blog</a>
+              <a class="hover:text-sapphire" href="/kontakt">Kontakt</a>
+            </div>
+          </div>
+
+          <div class="text-sm text-coal/70">
+            <p class="font-semibold text-coal">Kontakt</p>
+            <p class="mt-2">Internáty Veľký Diel – blok GH</p>
+            <p>Vysokoškolákov 20, Žilina</p>
+          </div>
+        </div>
+
+        <div class="mt-10 flex flex-col gap-2 border-t border-coal/10 pt-6 text-xs text-coal/60 md:flex-row md:items-center md:justify-between">
           <p>© {new Date().getFullYear()} Sapphire Clinic</p>
-          <p class="text-coal/60">Dermato venerológia · Estetická medicína · Plastická chirurgia</p>
+          <p>Informácie na webe sú informatívne a nenahrádzajú osobnú konzultáciu.</p>
         </div>
       </div>
     </footer>
