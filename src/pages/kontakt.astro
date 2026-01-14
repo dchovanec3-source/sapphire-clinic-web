@@ -1,0 +1,38 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+const lat = 49.209243;
+const lon = 18.757794;
+const bbox = `${lon-0.01}%2C${lat-0.005}%2C${lon+0.01}%2C${lat+0.005}`;
+const mapUrl = `https://www.openstreetmap.org/export/embed.html?bbox=${bbox}&layer=mapnik&marker=${lat}%2C${lon}`;
+---
+<BaseLayout title="Kontakt | Sapphire Clinic">
+  <section class="mx-auto max-w-6xl px-5 py-16">
+    <h1 class="text-4xl text-sapphire">Kontakt</h1>
+    <p class="mt-3 max-w-2xl text-coal/80">Internáty Veľký Diel, blok GH, Žilina.</p>
+
+    <div class="mt-8 grid gap-8 md:grid-cols-2">
+      <div class="rounded-2xl bg-white p-7 shadow-sm">
+        <h2 class="text-xl text-sapphire">Sapphire Clinic</h2>
+        <p class="mt-2 text-coal/80">
+          Internáty Veľký Diel – blok GH<br />
+          Vysokoškolákov 20, 010 08 Žilina
+        </p>
+
+        <div class="mt-6 space-y-2 text-coal/80">
+          <p><span class="text-coal/60">Telefón:</span> +421 XXX XXX XXX</p>
+          <p><span class="text-coal/60">E-mail:</span> info@sapphireclinic.sk</p>
+          <p><span class="text-coal/60">Objednávky:</span> telefonicky / emailom</p>
+        </div>
+
+        <p class="mt-6 text-sm text-coal/60">
+          Informácie na webe majú informatívny charakter a nenahrádzajú osobnú konzultáciu.
+        </p>
+      </div>
+
+      <div class="overflow-hidden rounded-2xl bg-white shadow-sm">
+        <iframe title="Mapa – Sapphire Clinic" src={mapUrl} class="h-[420px] w-full" loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

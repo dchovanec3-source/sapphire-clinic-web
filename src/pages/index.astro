@@ -1,16 +1,28 @@
 ---
-
+import BaseLayout from "../layouts/BaseLayout.astro";
 ---
+<BaseLayout>
+  <section class="relative overflow-hidden">
+    <div class="absolute inset-0">
+      <img src="/img/hero.png" alt="" class="h-full w-full object-cover opacity-25" />
+      <div class="absolute inset-0 bg-gradient-to-b from-sand via-sand/80 to-sand"></div>
+    </div>
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+    <div class="relative mx-auto max-w-6xl px-5 py-16 md:py-24">
+      <div class="max-w-2xl">
+        <h1 class="text-4xl leading-tight text-sapphire md:text-6xl">Sapphire Clinic</h1>
+        <p class="mt-4 text-lg text-coal/80 md:text-xl">
+          Súkromná ambulancia v Žiline zameraná na dermato venerológiu, estetickú medicínu,
+          plastickú chirurgiu a beauty ošetrenia.
+        </p>
+
+        <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+          <a href="/kontakt" class="rounded-full bg-sapphire px-6 py-3 text-white hover:opacity-90">Objednať sa</a>
+          <a href="/sluzby" class="rounded-full border border-sapphire/20 bg-white/60 px-6 py-3 text-sapphire hover:bg-white">
+            Pozrieť služby
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
