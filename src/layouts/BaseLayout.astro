@@ -1,4 +1,7 @@
 ---
+import "../styles/global.css";
+import "../styles/components.css";
+
 const {
   title = "Sapphire Clinic",
   description = "Súkromná ambulancia – dermato venerológia, estetická medicína a plastická chirurgia."
@@ -11,17 +14,17 @@ const {
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    <link rel="stylesheet" href="/styles/global.css" />
   </head>
-  <body class="min-h-screen">
+
+  <body class="min-h-screen bg-sand text-coal antialiased">
     <header class="sticky top-0 z-50 border-b border-coal/10 bg-sand/75 backdrop-blur">
       <div class="mx-auto max-w-6xl px-5 py-4">
-        <div class="flex items-center justify-between">
+        <div class="flex items-center justify-between gap-4">
           <a href="/" class="flex items-center gap-3">
-            <img src="/brand/logo.png" alt="Sapphire Clinic" class="h-9 w-auto" />
+            <img src="/brand/logo.png" alt="Sapphire Clinic" class="h-10 w-auto" />
           </a>
 
-          <nav class="hidden items-center gap-2 text-sm md:flex">
+          <nav class="hidden items-center gap-1 text-sm md:flex">
             <a class="rounded-full px-3 py-2 hover:bg-white/70 hover:text-sapphire" href="/sluzby">Služby</a>
             <a class="rounded-full px-3 py-2 hover:bg-white/70 hover:text-sapphire" href="/o-nas">O nás</a>
             <a class="rounded-full px-3 py-2 hover:bg-white/70 hover:text-sapphire" href="/blog">Blog</a>
@@ -39,36 +42,42 @@ const {
       <slot />
     </main>
 
-    <footer class="mt-16 border-t border-coal/10 bg-white/40">
-      <div class="mx-auto max-w-6xl px-5 py-12">
-        <div class="grid gap-8 md:grid-cols-3">
-          <div>
+    <footer class="mt-16 border-t border-coal/10 bg-white/45">
+      <div class="mx-auto max-w-6xl px-5 py-10">
+        <div class="grid gap-8 md:grid-cols-4">
+          <div class="md:col-span-2">
             <p class="text-sapphire font-semibold">Sapphire Clinic</p>
             <p class="mt-2 text-sm text-coal/70">
               Dermato venerológia · Estetická medicína · Plastická chirurgia · Beauty
             </p>
-          </div>
-
-          <div class="text-sm text-coal/70">
-            <p class="font-semibold text-coal">Navigácia</p>
-            <div class="mt-2 grid gap-2">
-              <a class="hover:text-sapphire" href="/sluzby">Služby</a>
-              <a class="hover:text-sapphire" href="/o-nas">O nás</a>
-              <a class="hover:text-sapphire" href="/blog">Blog</a>
-              <a class="hover:text-sapphire" href="/kontakt">Kontakt</a>
+            <div class="mt-4 text-sm text-coal/70">
+              <p>Internáty Veľký Diel – blok GH</p>
+              <p>Vysokoškolákov 20, Žilina</p>
             </div>
           </div>
 
           <div class="text-sm text-coal/70">
             <p class="font-semibold text-coal">Kontakt</p>
-            <p class="mt-2">Internáty Veľký Diel – blok GH</p>
-            <p>Vysokoškolákov 20, Žilina</p>
+            <div class="mt-2 grid gap-2">
+              <p>+421 XXX XXX XXX</p>
+              <p>info@sapphireclinic.sk</p>
+              <a class="text-sapphire hover:underline" href="/kontakt">Mapa a ako sa k nám dostať</a>
+            </div>
+          </div>
+
+          <div class="text-sm text-coal/70">
+            <p class="font-semibold text-coal">Sociálne siete</p>
+            <div class="mt-3 flex items-center gap-3">
+              <a class="rounded-full border border-coal/10 bg-white px-3 py-2 hover:border-sapphire/30" href="#" aria-label="Instagram">IG</a>
+              <a class="rounded-full border border-coal/10 bg-white px-3 py-2 hover:border-sapphire/30" href="#" aria-label="Facebook">FB</a>
+              <a class="rounded-full border border-coal/10 bg-white px-3 py-2 hover:border-sapphire/30" href="#" aria-label="TikTok">TT</a>
+            </div>
+            <p class="mt-3 text-xs text-coal/55">Doplň si reálne odkazy.</p>
           </div>
         </div>
 
-        <div class="mt-10 flex flex-col gap-2 border-t border-coal/10 pt-6 text-xs text-coal/60 md:flex-row md:items-center md:justify-between">
-          <p>© {new Date().getFullYear()} Sapphire Clinic</p>
-          <p>Informácie na webe sú informatívne a nenahrádzajú osobnú konzultáciu.</p>
+        <div class="mt-8 border-t border-coal/10 pt-5 text-xs text-coal/55">
+          Informácie na webe sú informatívne a nenahrádzajú osobnú konzultáciu.
         </div>
       </div>
     </footer>

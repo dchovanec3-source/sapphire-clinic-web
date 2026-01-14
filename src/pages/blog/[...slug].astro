@@ -1,0 +1,29 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { getCollection } from "astro:content";
+
+export async function getStaticPaths() {
+  const posts = await getCollection("blog");
+  return posts.map((post) => ({ params: { slug: post.slug }, props: { post } }));
+}
+
+const { post } = Astro.props;
+const { Content } = await post.render();
+---
+<BaseLayout title={`${post.data.title} | Sapphire Clinic`}>
+  <section class="mx-auto max-w-6xl px-5 py-16">
+    <div class="mx-auto max-w-3xl">
+      <a href="/blog" class="text-sm text-sapphire hover:underline">← Späť na blog</a>
+
+      <div class="mt-6 rounded-[2.25rem] bg-white p-8 shadow-sm md:p-10">
+        <p class="text-sm text-coal/60">{post.data.date.toLocaleDateString("sk-SK")}</p>
+        <h1 class="mt-2 text-4xl text-sapphire">{post.data.title}</h1>
+        <p class="mt-4 text-coal/80">{post.data.excerpt}</p>
+
+        <div class="prose prose-neutral mt-10 max-w-none prose-headings:text-sapphire prose-a:text-sapphire">
+          <Content />
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
